@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Miku Keytar: A playable two-axis web synthesizer inspired by the Ano Gakki instrument from Innocence" width="100%"></p>
+
 # Miku Keytar
 
 A playable two-axis web synthesizer inspired by the Ano Gakki instrument from *Innocence*.
@@ -357,3 +359,12 @@ live readout writes to the DOM once per animation frame. The render loop skips d
   each vocal voice is roughly 25 audio nodes, so very dense playing (many fingers plus all chord notes) costs more CPU
   than the lead. Reference-file decoding depends on the browser's codecs; very long files are refused above 60 MB.
 - **Hardware limits:** many simultaneous touches are capped by the device (commonly 5–10). Use *Reduced visuals* on slow phones.
+
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
+## License
+
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
