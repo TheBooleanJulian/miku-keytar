@@ -8,6 +8,10 @@ Static site: no backend, accounts, database, samples or paid services. All sound
 
 Stack: React + TypeScript + Vite, Web Audio API, Canvas 2D. Runtime dependencies: `react`, `react-dom` only.
 
+## Screenshots
+
+![Playing a note: a glowing trail across the pitch grid, with chord buttons below](docs/screenshots/playing.png)
+
 ## Install, develop, build
 
 Requires Node 20.19+ (developed on Node 22).
